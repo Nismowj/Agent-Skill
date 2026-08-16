@@ -1,4 +1,4 @@
-# 公网发布 · WorkBuddy Skill
+# 公网发布 · Agent Skill
 
 把本地 HTML / Markdown 文件，或任意网页链接，一键部署成可公网访问的链接（基于 EdgeOne Pages 免费一键部署接口），并自动把图片上传到免费图床、替换为永久直链。
 
@@ -10,18 +10,18 @@
 - 自动图片外链化（规避 EdgeOne 禁止 base64 内联的限制）
 - 支持反复调整版式 / 内容后重新发布，拿到新链接
 
-## 📦 安装（作为 WorkBuddy Skill）
-把本仓库克隆 / 下载到 WorkBuddy 的 skills 目录即可被识别：
+## 📦 安装（作为 Agent Skill）
+把本仓库克隆 / 下载到 Agent 的 skills 目录即可被识别：
 
 ```bash
 # Windows 示例
-git clone https://github.com/Nismowj/Agent-Skill.git "%USERPROFILE%\.workbuddy\skills\公网发布"
+git clone https://github.com/Nismowj/Agent-Skill.git "%USERPROFILE%\Agent\skills\公网发布"
 
 # macOS / Linux 示例
-git clone https://github.com/Nismowj/Agent-Skill.git ~/.workbuddy/skills/公网发布
+git clone https://github.com/Nismowj/Agent-Skill.git ~/Agent/skills/公网发布
 ```
 
-放好后，在 WorkBuddy 里说「公网发布 / 发布到公网 / 部署网页 / 分享网页 / publish」即可触发。
+放好后，在 Agent 里说「公网发布 / 发布到公网 / 部署网页 / 分享网页 / publish」即可触发。
 
 ## 🚀 使用
 ```bash
